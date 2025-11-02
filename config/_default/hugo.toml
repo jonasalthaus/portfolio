@@ -1,25 +1,24 @@
-copyright = "© Your Name"
+copyright = "© Jonas Althaus"
 defaultContentLanguage = "en"
 disableKinds = ["taxonomy"]
 enableRobotsTXT = true
 languageCode = "en"
 timeZone = "Europe/Berlin"
 timeout = "120s"
-title = "Gallery"
+# title = "Einblick"
 
 [params]
   defaultTheme = "dark"
-  description = "Example site for hugo-theme-gallery"
-  title = "My Gallery"
-  [params.author]
-    email = "user@example.com"
-    name = "Your Name"
+  description = "Shot "
+  title = "Einblick"
+  # [params.author]
+  #  email = "user@example.com"
+  #  name = "Your Name"
   [params.socialIcons]
-    facebook = "https://www.facebook.com/"
-    instagram = "https://www.instagram.com/"
-    github = "https://github.com/nicokaiser/hugo-theme-gallery/"
-    youtube = "https://www.youtube.com/"
-    email = "mailto:user@example.com"
+    instagram = "https://www.instagram.com/jonas.althaus"
+    #soundcloud = "https://www.soundcloud.com/djjerezurich"
+    #youtube = "https://www.youtube.com/mixedbyjere"
+    #email = "mailto:user@example.com"
     #website = "https://example.com"
     #mastodon = "https://example.com"
     #pixelfed = "https://example.com"
@@ -53,8 +52,8 @@ title = "Gallery"
 
 [menu]
   [[menu.footer]]
-    name = "GitHub"
-    url = "https://github.com/nicokaiser/hugo-theme-gallery/"
+    name = "Linktree"
+    url = "https://linktr.ee/jere.fm"
     weight = 3
 
 [services]
