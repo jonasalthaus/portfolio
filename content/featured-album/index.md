@@ -1,12 +1,13 @@
 ---
 date: 2023-01-12
-title: Einblicke
+title: Featured
 params:
   featured: true
   private: true # do not show in list, only as feature
-description: This is a featured album. It is private, so it is only shown on the homepage.
+description: A view through my lens.
 resources:
-  - src: cover.jpg
+  - src: cover.jpeg
     params:
       cover: true
+      hidden: true
 ---

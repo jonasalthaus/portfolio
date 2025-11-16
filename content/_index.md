@@ -1,7 +1,7 @@
 ---
-description: Ein Jahr Fotographie mit meiner Fuji XT-50.
+description: Ein Jahr Fotographie mit einer Fujifilm XT-50.
 #lastmod: 2023-07-05
-title: Einblick
+title: Portfolio
 resources:
   - src: martin-martz-wRuhOOaG-Z4-unsplash.jpg
     params:

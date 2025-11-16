@@ -10,7 +10,7 @@ timeout = "120s"
 [params]
   defaultTheme = "dark"
   description = "Shot "
-  title = "Einblick"
+  title = "Portfolio"
   # [params.author]
   #  email = "user@example.com"
   #  name = "Your Name"

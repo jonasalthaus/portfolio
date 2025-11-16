@@ -1,16 +1,14 @@
 ---
-description: Memories of Madeira.
+description: Dreamy memories from Madeira.
 # menus: "main"
-title: Madeira
+title: Madeira Lovers
 categories: []
-weight: 3
+weight: 5
 params:
-  featured_image: DSCF0143.jpg
   theme: dark
-  sort_order: desc
-  sort_by: Name # Exif.Date
 resources:
-  - src: DSCF0145.jpg
+  - src: cover.jpeg
     params:
       cover: true
+      hidden: true
 ---

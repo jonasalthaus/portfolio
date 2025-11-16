@@ -2,12 +2,13 @@
 description: 
 # menus: "main"
 title: Portraits
-weight: 2
+weight: 4
 categories: []
 params:
-  theme: light
+  theme: dark
 resources:
-  - src: mina-rad-V94CguEmeos-unsplash.jpg
+  - src: cover.jpeg
     params:
       cover: true
+      hidden: true
 ---
