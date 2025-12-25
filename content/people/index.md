@@ -7,8 +7,20 @@ categories: []
 params:
   theme: dark
 resources:
-  - src: cover.jpeg
+  - src: _cover.jpeg
     params:
       cover: true
+      hidden: true
+  - src: ccc.jpeg
+    params:
+      hidden: true
+  - src: nn.jpeg
+    params:
+      hidden: true
+  - src: mm.jpeg
+    params:
+      hidden: true
+  - src: ppp.jpeg
+    params:
       hidden: true
 ---

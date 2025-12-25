@@ -1,5 +1,5 @@
 ---
-description: Ein Jahr Fotographie mit einer Fujifilm XT-50.
+description: A glimpse into the view of my Fujifilm XT-50.
 #lastmod: 2023-07-05
 title: Portfolio
 resources:
